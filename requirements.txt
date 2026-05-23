@@ -1,0 +1,8 @@
+groq
+python-dotenv
+requests
+pydantic
+rich
+langchain
+langchain-groq
+beautifulsoup4
